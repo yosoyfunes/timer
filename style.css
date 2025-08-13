@@ -1,0 +1,187 @@
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    text-align: center;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    max-width: 500px;
+    width: 90%;
+}
+
+h1 {
+    margin-bottom: 30px;
+    color: #333;
+    font-weight: 300;
+    font-size: 2.5em;
+}
+
+.controls {
+    margin-bottom: 30px;
+}
+
+.input-group {
+    margin: 15px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+label {
+    font-weight: 500;
+    color: #555;
+    min-width: 120px;
+    text-align: right;
+}
+
+input {
+    padding: 12px 16px;
+    font-size: 1em;
+    border: 2px solid #e1e5e9;
+    border-radius: 10px;
+    outline: none;
+    transition: border-color 0.3s ease;
+    width: 200px;
+}
+
+input:focus {
+    border-color: #667eea;
+}
+
+.button-group {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin: 30px 0;
+}
+
+button {
+    padding: 12px 24px;
+    font-size: 1em;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.btn-primary {
+    background: #667eea;
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #5a6fd8;
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background: #f8f9fa;
+    color: #495057;
+    border: 2px solid #e1e5e9;
+}
+
+.btn-secondary:hover {
+    background: #e9ecef;
+    transform: translateY(-2px);
+}
+
+.timer-display {
+    margin: 40px 0;
+    padding: 30px;
+    background: #f8f9ff;
+    border-radius: 15px;
+    border: 2px solid #e1e8ff;
+}
+
+.contador {
+    font-size: 4em;
+    font-weight: 300;
+    color: #333;
+    margin: 20px 0;
+    font-family: 'SF Mono', Monaco, monospace;
+}
+
+.mensaje {
+    font-size: 1.3em;
+    margin-bottom: 20px;
+    color: #666;
+    font-weight: 400;
+}
+
+.time-buttons {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.time-btn {
+    padding: 8px 16px;
+    background: #f0f0f0;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 0.9em;
+    transition: all 0.2s ease;
+}
+
+.time-btn:hover {
+    background: #e0e0e0;
+}
+
+#pantallaCompleta {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 40px;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1000;
+}
+
+#pantallaCompleta .contador {
+    font-size: 8em;
+    color: white;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+#pantallaCompleta .mensaje {
+    color: white;
+    font-size: 2em;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.expired {
+    color: #dc3545 !important;
+    animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+    0% { opacity: 1; }
+    50% { opacity: 0.5; }
+    100% { opacity: 1; }
+}
+
+.paused {
+    opacity: 0.6;
+}
